@@ -223,7 +223,7 @@ resource "auth0_custom_domain_verification" "auth" {
 resource "auth0_tenant" "canary" {
   friendly_name = "Canary"
   picture_url   = "${local.frontend_production_apex}/favicon.svg"
-  support_email = "low.szeyoong@gmail.com"
+  support_email = "canary.agentic.markets@gmail.com"
 
   flags {
     enable_custom_domain_in_emails = true

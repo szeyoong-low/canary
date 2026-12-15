@@ -667,7 +667,7 @@ export default function PrivacyPolicy() {
           Us:
         </p>
         <ul>
-          <li>By email: low.szeyoong@gmail.com</li>
+          <li>By email: canary.agentic.markets@gmail.com</li>
         </ul>
       </div>
     </div>
