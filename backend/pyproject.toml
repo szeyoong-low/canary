@@ -14,7 +14,7 @@ dependencies = [
     "langgraph>=1.2.18",
     "polars>=1.44.2",
     "pyjwt[crypto]>=2.15.1",
-    "sqlalchemy[asyncio]>=2.1.4",
+    "sqlalchemy[asyncio]>=2.1.10",
 ]
 
 [dependency-groups]
